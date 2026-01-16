@@ -1,0 +1,1 @@
+A beautiful, animated, and highly customizable Message Bar for Android and iOS, built using Compose Multiplatform. This component allows you to display snackbar-like notifications with distinct states (Success, Error, Info) from shared code.
